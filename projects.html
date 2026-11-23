@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Abdulaziz Sramijou's project concepts, academic research, and Software Engineering coursework.">
+    <title>Projects | Abdulaziz Sramijou</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">AS<span>.</span></a>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="page-banner">
+    <div class="section-wrap">
+        <p class="eyebrow">PROJECTS & LEARNING</p>
+        <h1>Learning by <span>building and exploring.</span></h1>
+        <p class="lead">
+            Academic work and project ideas connected to my studies.
+        </p>
+    </div>
+</section>
+
+<section class="section-wrap">
+
+    <div class="notice">
+        <strong>Note:</strong>
+        Items marked as an idea or research work are not presented
+        as completed software products.
+    </div>
+
+    <div class="project-list">
+
+        <article class="project-card">
+
+            <div class="project-top">
+                <span class="project-type">Project Concept</span>
+                <span class="project-index">01</span>
+            </div>
+
+            <h2>University Room Directions App</h2>
+
+            <p>
+                A concept for a university application where students
+                enter a lecture room number and receive directions
+                to help them find the location on campus.
+            </p>
+
+            <button class="text-button"
+            onclick="toggleDetails('details1', this)" aria-controls="details1" aria-expanded="false">
+                Show project details +
+            </button>
+
+            <div class="project-details" id="details1" hidden>
+                <p><strong>Purpose:</strong> Help students locate classrooms.</p>
+                <p><strong>Possible features:</strong> Room search and building information.</p>
+                <p><strong>Status:</strong> Project idea.</p>
+            </div>
+
+        </article>
+
+        <article class="project-card">
+
+            <div class="project-top">
+                <span class="project-type">Academic Research</span>
+                <span class="project-index">02</span>
+            </div>
+
+            <h2>Traffic Management Research</h2>
+
+            <p>
+                Academic research exploring traffic congestion,
+                its causes and effects, and how technology and
+                software solutions can support traffic management.
+            </p>
+
+            <button class="text-button"
+            onclick="toggleDetails('details2', this)" aria-controls="details2" aria-expanded="false">
+                Show project details +
+            </button>
+
+            <div class="project-details" id="details2" hidden>
+                <p><strong>Focus:</strong> Traffic congestion challenges and limitations.</p>
+                <p><strong>Type:</strong> Academic research.</p>
+                <p><strong>Status:</strong> Research work.</p>
+            </div>
+
+        </article>
+
+        <article class="project-card">
+
+            <div class="project-top">
+                <span class="project-type">Coursework</span>
+                <span class="project-index">03</span>
+            </div>
+
+            <h2>Personal Portfolio Website</h2>
+
+            <p>
+                A CIS 201 web design project demonstrating
+                HTML, CSS, responsive navigation, and JavaScript.
+            </p>
+
+            <button class="text-button"
+            onclick="toggleDetails('details3', this)" aria-controls="details3" aria-expanded="false">
+                Show project details +
+            </button>
+
+            <div class="project-details" id="details3" hidden>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript.</p>
+                <p><strong>Features:</strong> Four pages and interactive elements.</p>
+                <p><strong>Status:</strong> Coursework project.</p>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <p>© <span id="currentYear"></span> Abdulaziz Sramijou.</p>
+    <p>Software Engineering Student · Riyadh, Saudi Arabia</p>
+</footer>
+
+</body>
+</html>

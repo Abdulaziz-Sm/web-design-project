@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Abdulaziz Sramijou in Riyadh about technology projects, professional connections, and opportunities.">
+    <title>Contact | Abdulaziz Sramijou</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">AS<span>.</span></a>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a class="active" href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="page-banner">
+    <div class="section-wrap">
+        <p class="eyebrow">CONTACT</p>
+        <h1>Let's start a <span>conversation.</span></h1>
+        <p class="lead">
+            Use the form below to leave a message or share an opportunity.
+        </p>
+    </div>
+</section>
+
+<section class="section-wrap contact-layout">
+
+    <div class="contact-copy">
+
+        <h2>Get in Touch</h2>
+
+        <p>
+            I am interested in connecting with people in technology,
+            learning about projects, and exploring opportunities to grow.
+        </p>
+
+        <div class="contact-detail">
+            <span class="detail-label">LOCATION</span>
+            <strong>Riyadh, Saudi Arabia</strong>
+        </div>
+
+        <div class="contact-detail">
+            <span class="detail-label">UNIVERSITY</span>
+            <strong>Al Yamamah University</strong>
+        </div>
+
+    </div>
+
+    <form class="contact-form"
+    id="contactForm"
+    onsubmit="handleContactForm(event)">
+
+        <h2>Send a Message</h2>
+
+        <label for="visitorName">Your Name</label>
+        <input type="text" id="visitorName"
+        required placeholder="Enter your name">
+
+        <label for="visitorEmail">Email Address</label>
+        <input type="email" id="visitorEmail"
+        required placeholder="name@example.com">
+
+        <label for="messageTopic">Subject</label>
+
+        <select id="messageTopic" required>
+            <option value="">Select a subject</option>
+            <option>Project opportunity</option>
+            <option>Professional connection</option>
+            <option>General inquiry</option>
+        </select>
+
+        <label for="visitorMessage">Message</label>
+
+        <textarea id="visitorMessage"
+        rows="5" required
+        placeholder="Write your message..."></textarea>
+
+        <p class="form-hint">
+            All fields are required.
+            This demo form does not send an actual email.
+        </p>
+
+        <button class="button primary submit-button" type="submit">
+            Submit Message
+        </button>
+
+        <div class="form-result" id="formResult"></div>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <p>© <span id="currentYear"></span> Abdulaziz Sramijou.</p>
+    <p>Software Engineering Student · Riyadh, Saudi Arabia</p>
+</footer>
+
+</body>
+</html>
